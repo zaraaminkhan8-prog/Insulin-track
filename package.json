@@ -1,0 +1,19 @@
+{
+  "name": "insulintrack",
+  "version": "1.0.0",
+  "description": "Tamper-proof insulin cold-chain ledger (EVM / Hardhat)",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "simulate": "node scripts/sensor-simulator.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5"
+  }
+}

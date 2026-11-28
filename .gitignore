@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Hardhat and frontend build output
+artifacts/
+cache/
+typechain-types/
+coverage/
+dist/
+frontend/dist/
+
+# Local deployment output
+/deployment.json
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Temporary and operating-system files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
